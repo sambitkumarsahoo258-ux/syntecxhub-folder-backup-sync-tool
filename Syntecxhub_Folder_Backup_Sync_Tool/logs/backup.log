@@ -1,0 +1,72 @@
+2026-07-12 19:46:10 - INFO - Backup started.
+2026-07-12 19:46:10 - INFO - Created backup folder: backups\backup_2026-07-12_19-46-10
+2026-07-12 19:46:11 - INFO - Copied: documents\resume.pdf
+2026-07-12 19:46:11 - INFO - Copied: notes.txt
+2026-07-12 19:46:11 - INFO - Copied: photo.jpg
+2026-07-12 19:46:11 - INFO - ZIP created: backups\backup_2026-07-12_19-46-10.zip
+2026-07-12 19:46:11 - INFO - Total copied files: 3
+2026-07-12 19:46:11 - INFO - Total skipped files: 0
+2026-07-12 19:46:11 - INFO - ZIP archive path: backups\backup_2026-07-12_19-46-10.zip
+2026-07-12 19:46:11 - INFO - Log file: logs\backup.log
+2026-07-12 19:46:11 - INFO - Backup completed successfully.
+2026-07-12 19:47:13 - INFO - Backup started.
+2026-07-12 19:47:13 - INFO - Created backup folder: backups\backup_2026-07-12_19-47-13
+2026-07-12 19:47:13 - INFO - Copied: documents\resume.pdf
+2026-07-12 19:47:13 - INFO - Copied: notes.txt
+2026-07-12 19:47:13 - INFO - Copied: photo.jpg
+2026-07-12 19:47:13 - INFO - Total copied files: 3
+2026-07-12 19:47:13 - INFO - Total skipped files: 0
+2026-07-12 19:47:13 - INFO - Log file: logs\backup.log
+2026-07-12 19:47:13 - INFO - Backup completed successfully.
+2026-07-12 19:47:56 - INFO - Backup started.
+2026-07-12 19:47:56 - INFO - Dry run mode enabled; backup folder will not be created.
+2026-07-12 19:47:56 - INFO - Would create directory: backups\backup_2026-07-12_19-47-56\documents
+2026-07-12 19:47:56 - INFO - Would copy: documents\resume.pdf
+2026-07-12 19:47:56 - INFO - Would copy: notes.txt
+2026-07-12 19:47:56 - INFO - Would copy: photo.jpg
+2026-07-12 19:47:56 - INFO - Total copied files: 3
+2026-07-12 19:47:56 - INFO - Total skipped files: 0
+2026-07-12 19:47:56 - INFO - Log file: logs\backup.log
+2026-07-12 19:47:56 - INFO - Backup completed successfully.
+2026-07-12 19:48:04 - INFO - Backup started.
+2026-07-12 19:48:04 - INFO - Created backup folder: backups\backup_2026-07-12_19-48-04
+2026-07-12 19:48:04 - INFO - Copied: documents\resume.pdf
+2026-07-12 19:48:04 - INFO - Copied: notes.txt
+2026-07-12 19:48:04 - INFO - Copied: photo.jpg
+2026-07-12 19:48:04 - INFO - ZIP created: backups\backup_2026-07-12_19-48-04.zip
+2026-07-12 19:48:04 - INFO - Total copied files: 3
+2026-07-12 19:48:04 - INFO - Total skipped files: 0
+2026-07-12 19:48:04 - INFO - ZIP archive path: backups\backup_2026-07-12_19-48-04.zip
+2026-07-12 19:48:04 - INFO - Log file: logs\backup.log
+2026-07-12 19:48:04 - INFO - Backup completed successfully.
+2026-07-12 19:55:11 - INFO - Backup started.
+2026-07-12 19:55:11 - INFO - Created backup folder: backups\backup_2026-07-12_19-55-11
+2026-07-12 19:55:11 - INFO - Skipped: documents\resume.pdf
+2026-07-12 19:55:11 - INFO - Skipped: notes.txt
+2026-07-12 19:55:11 - INFO - Skipped: photo.jpg
+2026-07-12 19:55:11 - INFO - ZIP created: backups\backup_2026-07-12_19-55-11.zip
+2026-07-12 19:55:11 - INFO - Total copied files: 0
+2026-07-12 19:55:11 - INFO - Total skipped files: 3
+2026-07-12 19:55:11 - INFO - ZIP archive path: backups\backup_2026-07-12_19-55-11.zip
+2026-07-12 19:55:11 - INFO - Log file: logs\backup.log
+2026-07-12 19:55:11 - INFO - Backup completed successfully.
+2026-07-12 20:12:38 - INFO - Backup started.
+2026-07-12 20:12:38 - INFO - Created backup folder: backups\backup_2026-07-12_20-12-38
+2026-07-12 20:12:38 - INFO - Copied: documents\resume.pdf
+2026-07-12 20:12:38 - INFO - Copied: notes.txt
+2026-07-12 20:12:38 - INFO - Copied: photo.jpg
+2026-07-12 20:12:38 - INFO - Total copied files: 3
+2026-07-12 20:12:38 - INFO - Total skipped files: 0
+2026-07-12 20:12:38 - INFO - Log file: logs\backup.log
+2026-07-12 20:12:38 - INFO - Backup completed successfully.
+2026-07-12 20:13:07 - INFO - Backup started.
+2026-07-12 20:13:07 - INFO - Created backup folder: backups\backup_2026-07-12_20-13-07
+2026-07-12 20:13:07 - INFO - Skipped: documents\resume.pdf
+2026-07-12 20:13:07 - INFO - Skipped: notes.txt
+2026-07-12 20:13:07 - INFO - Skipped: photo.jpg
+2026-07-12 20:13:07 - INFO - Deleted old backup: backups\backup_2026-07-12_19-46-10
+2026-07-12 20:13:07 - INFO - Total copied files: 0
+2026-07-12 20:13:07 - INFO - Total skipped files: 3
+2026-07-12 20:13:07 - INFO - Total deleted backups: 1
+2026-07-12 20:13:07 - INFO - Log file: logs\backup.log
+2026-07-12 20:13:07 - INFO - Backup completed successfully.
